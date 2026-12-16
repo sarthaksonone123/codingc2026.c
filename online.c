@@ -1,9 +1,9 @@
 #include <stdio.h>
- #define PI 3.14159 
- int main() {
-   float radius,area; 
-    printf("Enter the radius of the circle: ");
-     scanf("%f", &radius);
-      area = PI * radius * radius;
-       printf("Area of the circle = %.2f\n", area);
-        return 0; }
+ int main() { float a, b, c, average; 
+  printf("Enter three numbers: ");
+   scanf("%f %f %f", &a, &b, &c);
+    average = (a + b + c) / 3;
+     printf("Average of the three numbers = %.2f\n", 
+      average);
+       return 0; 
+      }
